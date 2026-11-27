@@ -349,7 +349,7 @@ function readScroll(){
 addEventListener('scroll', readScroll, {passive:true}); readScroll();
 
 if (renderer){
- renderer.setPixelRatio(Math.min(devicePixelRatio, 2));
+ renderer.setPixelRatio(Math.min(devicePixelRatio, 1.5));
  renderer.shadowMap.enabled = true;
  renderer.shadowMap.type = THREE.PCFSoftShadowMap;
  renderer.toneMapping = THREE.ACESFilmicToneMapping;
@@ -363,7 +363,7 @@ if (renderer){
  const sun = new THREE.DirectionalLight(0xfff0e0, 2.6);
  sun.position.set(14, 22, 12);
  sun.castShadow = true;
- sun.shadow.mapSize.set(2048, 2048);
+ sun.shadow.mapSize.set(1024, 1024);
  Object.assign(sun.shadow.camera, {left:-18, right:18, top:18, bottom:-18, near:1, far:70});
  sun.shadow.bias = -0.0004; sun.shadow.normalBias = 0.02;
  scene.add(sun);
