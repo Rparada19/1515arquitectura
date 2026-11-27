@@ -465,10 +465,10 @@ if (renderer){
 
   const mobile = innerWidth < 960;
   const ang = -.7 + smooth * 1.6 + mx * .25 + (reduce ? 0 : Math.sin(t*.15)*.05);
-  const r = mobile ? 40 : 30 - smooth * 3;
+  const r = mobile ? 58 : 30 - smooth * 3;
   camera.position.set(Math.sin(ang)*r, 11 - smooth*3 - my*2, Math.cos(ang)*r);
   const lookX = mobile ? 0 : -5 + smooth*1.5;
-  camera.lookAt(lookX, mobile ? 4.5 : 2.6, 0);
+  camera.lookAt(lookX, mobile ? -4 : 2.6, 0);
   group.position.x = 0;
   renderer.render(scene, camera);
  }
