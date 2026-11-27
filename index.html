@@ -468,7 +468,7 @@ if (renderer){
   const r = mobile ? 58 : 38 - smooth * 2;
   camera.position.set(Math.sin(ang)*r, 11 - smooth*3 - my*2, Math.cos(ang)*r);
   const lookX = mobile ? 0 : -7 + smooth*1.5;
-  camera.lookAt(lookX, mobile ? -4 : 2.6, 0);
+  camera.lookAt(lookX, mobile ? 9 - 13*Math.min(1, smooth*4) : 2.6, 0);
   group.position.x = 0;
   renderer.render(scene, camera);
  }
